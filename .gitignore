@@ -1,0 +1,24 @@
+# R and RStudio session/workspace files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Local configuration and environment files
+.Renviron
+.Rprofile
+.env
+.env.*
+!.env.example
+
+# Temporary files and operating-system metadata
+*.tmp
+*.temp
+*.swp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Raw dataset: redistribution terms have not been verified
+/data/air_quality.csv
